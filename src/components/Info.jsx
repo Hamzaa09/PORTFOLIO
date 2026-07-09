@@ -52,8 +52,7 @@ const Info = () => {
         id="paragraph"
         className="text-[#F0F0F0] w-full px-15 lg:w-1/2 text-xl lg:text-2xl font-medium text-center leading-10"
       >
-        I'm Muhammad Hamza - A passionate Web developer building scalable
-        web solutions using the MERN stack.
+        I'm Muhammad Hamza, a Computer Science student building full-stack MERN applications, now diving deep into AI/ML, computer vision, and automation.
       </p>
 
       <div

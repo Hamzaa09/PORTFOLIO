@@ -41,6 +41,19 @@ const Project = () => {
       stagger: 0.06,
       ease: "power1.inOut",
     });
+
+    gsap.from("#bottom-grid-2 a", {
+      scrollTrigger: {
+        trigger: "#bottom-grid-2",
+        start: "top 90%",
+        end: "+=300",
+      },
+      yPercent: 100,
+      opacity: 0,
+      duration: 1,
+      stagger: 0.06,
+      ease: "power1.inOut",
+    });
   });
   return (
     <section
@@ -115,6 +128,44 @@ const Project = () => {
             </span>
           </a>
 
+
+          <a
+            href="https://cems-rose.vercel.app/"
+            target="blank"
+            className="group relative rounded-md h-70 overflow-hidden hover:cursor-pointer"
+          >
+            <img
+              src="/project_8.png"
+              alt=""
+              className="object-cover w-full h-full group-hover:scale-105 duration-500 rounded-md"
+            />
+
+            <span className="absolute left-[-200px] bottom-0 group-hover:left-0 group-hover:opacity-100 duration-500 bg-[#e0f11f] opacity-0 px-5 py-3 font-semibold text-xl rounded-tr-xl">
+              Cricket Equipments <br /> Management System
+            </span>
+          </a>
+        </div>
+
+        <div
+          id="bottom-grid-2"
+          className="flex justify-center items-center gap-5 lg:my-5"
+        >
+          {/* <a
+            href="https://i-built-this-next-js.vercel.app/"
+            target="blank"
+            className="group relative rounded-md h-70 overflow-hidden hover:cursor-pointer"
+          >
+            <img
+              src="/project_7.png"
+              alt=""
+              className="object-cover w-full h-full group-hover:scale-105 duration-500 rounded-md"
+            />
+
+            <span className="absolute left-[-200px] bottom-0 group-hover:left-0 group-hover:opacity-100 duration-500 bg-[#e0f11f] opacity-0 p-5 font-semibold text-xl rounded-tr-xl">
+              iBuitThis - Next.js
+            </span>
+          </a> */}
+
           <a
             href="https://www.linkedin.com/feed/update/urn:li:activity:7403464015386959873/"
             target="blank"
@@ -130,6 +181,7 @@ const Project = () => {
               Hand As Controller
             </span>
           </a>
+
         </div>
       </div>
     </section>

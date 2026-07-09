@@ -121,7 +121,7 @@ const Education = () => {
 
             <p className="font-[pfOne] text-[#f0f0f0] text-lg">
               Currently building a strong foundation in software development
-              with a focus on full-stack development & problem solving.
+              with a focus on AI/ML & problem solving.
             </p>
           </div>
         </div>
