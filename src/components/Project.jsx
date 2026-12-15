@@ -79,7 +79,7 @@ const Project = () => {
       <div className="flex flex-col mt-10">
         <div id="top-grid" className="grid lg:grid-cols-2 gap-5 my-5">
           <a
-            href="https://e-commerce-store-clientside.vercel.app"
+            href="https://jogkar.vercel.app"
             target="blank"
             className="group relative rounded-md h-70 overflow-hidden hover:cursor-pointer"
           >
