@@ -6,8 +6,9 @@ const InfiniteScroll = () => {
     "COMPUTER VISION",
     "MERN",
     "AI",
+    "ML",
+    "N8N",
     "C / C++ / JAVA",
-    "ML"
   ];
 
   return (

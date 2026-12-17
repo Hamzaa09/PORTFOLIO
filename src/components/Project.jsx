@@ -95,7 +95,7 @@ const Project = () => {
           </a>
 
           <a
-            href="https://mern-chat-app-client-six.vercel.app"
+            href="https://letschatup.vercel.app"
             target="blank"
             className="group relative rounded-md h-70 overflow-hidden hover:cursor-pointer"
           >

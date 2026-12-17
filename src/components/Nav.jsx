@@ -177,8 +177,8 @@ export default function Nav() {
           <div className="relative flex items-center gap-2 sm:gap-3 mb-5">
             {/* Remix Button */}
             <a
-              href="/Resume-Muammad_Hamza.pdf"
-              download={"Resume-Muammad_Hamza.pdf"}
+              href="/Muammad_Hamza_FSE.pdf"
+              download={"Muammad_Hamza_FSE.pdf"}
             >
               <button
                 onClick={handleClick}

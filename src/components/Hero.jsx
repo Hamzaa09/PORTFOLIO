@@ -92,7 +92,7 @@ const Hero = () => {
       className="w-full flex flex-col justify-center gap-5 items-center pt-20 bg-[#121212]"
     >
       <h5 id="tagLine" className="text-[#F0F0F080] font-semibold text-lg">
-        Practice Over Perfection
+        Turning Ideas Into Systems
       </h5>
 
       <div className="relative flex flex-col justify-start items-center gap-0">

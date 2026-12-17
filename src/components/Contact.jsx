@@ -147,7 +147,7 @@ const Contact = () => {
             id="text-2"
             className="text-xl font-[pfOne] text-[#F0F0F0] leading-9"
           >
-            Karachi West, Pakistan <br />
+            Karachi, Pakistan <br />
             <a href="" target="_blank" className="text-[#e0f11f]">
               hamza036513@gmail.com
             </a>

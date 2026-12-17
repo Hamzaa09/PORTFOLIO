@@ -134,7 +134,7 @@ const About = () => {
               <div className="w-1/2">
                 <h4 className="font-semibold text-xl">MERN Stack</h4>
                 <p className="text-lg mt-2 leading-6 pr-3">
-                  Full-stack web development
+                  Scalable full-stack web applications & APIs
                 </p>
               </div>
               <div className="text-6xl px-4 border-1 border-[#E0F11F] border-l-[#1212124D] font-bold text-[#1212124D] text-center w-1/2">
@@ -146,7 +146,7 @@ const About = () => {
               <div className="w-1/2">
                 <h4 className="font-semibold text-xl">C / C++ / Java</h4>
                 <p className="text-lg mt-2 leading-6 pr-3">
-                  Core programming and OOP
+                  OOP, Data Structures & Problem Solving
                 </p>
               </div>
               <div className="text-6xl px-4 border-1 border-[#E0F11F] border-l-[#1212124D] font-bold text-[#1212124D] text-center w-1/2">
@@ -158,7 +158,7 @@ const About = () => {
               <div className="w-1/2">
                 <h4 className="font-semibold text-xl">Computer Vision</h4>
                 <p className="text-lg mt-2 leading-6 pr-3">
-                  OpenCV and Mediapipe
+                  Real-time object detection & tracking (OpenCV, MediaPipe)
                 </p>
               </div>
               <div className="text-6xl px-4 border-1 border-[#E0F11F] border-l-[#1212124D] font-bold text-[#1212124D] text-center w-1/2">
@@ -170,7 +170,7 @@ const About = () => {
               <div className="w-1/2">
                 <h4 className="font-semibold text-xl">AI Automation</h4>
                 <p className="text-lg mt-2 leading-6 pr-3">
-                  Workflow automation with n8n
+                  AI agents & worflow automations using n8n
                 </p>
               </div>
               <div className="text-6xl px-4 border-1 border-[#E0F11F] border-l-[#1212124D] font-bold text-[#1212124D] text-center w-1/2">
@@ -182,7 +182,7 @@ const About = () => {
               <div className="w-1/2">
                 <h4 className="font-semibold text-xl">Tools & Deployment</h4>
                 <p className="text-lg mt-2 leading-6 pr-3">
-                  Git, GitHub, and hosting platforms
+                  Git, GitHub, Vercel, Render & AWS
                 </p>
               </div>
               <div className="text-6xl px-4 border-1 border-[#E0F11F] border-l-[#1212124D] font-bold text-[#1212124D] text-center w-1/2">
